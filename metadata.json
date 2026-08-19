@@ -1,0 +1,6 @@
+{
+  "name": "India RERA Scraper & Project Analytics Suite",
+  "description": "Automated scraping, OCR CAPTCHA processing, live job monitoring, project data extraction, checkpoint recovery, and multi-sheet Excel exporter for all Indian State RERA portals.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
